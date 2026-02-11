@@ -1,0 +1,14 @@
+require("@nomiclabs/hardhat-ethers");
+require("dotenv").config();
+
+const config = {
+  solidity: "0.8.28",
+  networks: {
+    sepolia: {
+      url: process.env.INFURA_URL,
+      accounts: [process.env.PRIVATE_KEY]
+    }
+  }
+};
+
+module.exports = config;
